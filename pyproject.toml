@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pathwise"
+version = "0.1.0"
+description = "PathWise: vector database and retrieval-augmented generation for pathology images."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "faiss-cpu>=1.8.0",
+    "Pillow>=10.0.0",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+models = [
+    "torch>=2.2.0",
+    "transformers>=4.44.0",
+    "datasets>=2.19.0",
+]
+app = ["streamlit>=1.33.0"]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+pathwise = "pathwise.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
