@@ -1,0 +1,170 @@
+{
+  "task": "rag",
+  "generator": "nearest",
+  "k": 5,
+  "mode": "flat",
+  "queries": 6111,
+  "held_out_queries": 6111,
+  "exact_match": 0.44100801832760594,
+  "token_f1": 0.45439134547607374,
+  "yes_no_accuracy": 0.5747023809523809,
+  "yes_no_majority_baseline": 0.5398809523809524,
+  "open_exact_match": 0.2777171937477281,
+  "open_majority_baseline": 0.0,
+  "open_token_f1": 0.3074465693218053,
+  "yes_no_count": 3360,
+  "open_count": 2751,
+  "majority_answer": "yes",
+  "majority_yes_no": "yes",
+  "successes": [
+    {
+      "question": "does mycobacterium avium infection in a duodenal biopsy from a patient with aids show massive intracellular macrophage infection with acid-fast organisms filamentous and pink in this acid-fast stain preparation?",
+      "gold": "yes",
+      "prediction": "yes",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "yes_no": true,
+      "top_question_score": 0.8271889686584473,
+      "top_image_score": 0.864534854888916,
+      "held_out": true
+    },
+    {
+      "question": "does pbf show branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground-glass nuclei?",
+      "gold": "no",
+      "prediction": "no",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "yes_no": true,
+      "top_question_score": 0.6521497964859009,
+      "top_image_score": 0.9377424716949463,
+      "held_out": true
+    },
+    {
+      "question": "is chematic mechanisms involved in pathogenesis of two main types of diabetes mellitus?",
+      "gold": "yes",
+      "prediction": "yes",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "yes_no": true,
+      "top_question_score": 0.8264148235321045,
+      "top_image_score": 0.9552530646324158,
+      "held_out": true
+    },
+    {
+      "question": "are there inadequate t cells to mount a granulomatous response?",
+      "gold": "yes",
+      "prediction": "yes",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "yes_no": true,
+      "top_question_score": 0.7053930759429932,
+      "top_image_score": 0.864534854888916,
+      "held_out": true
+    },
+    {
+      "question": "does the trabecular bone forming the marrow space show trabeculae with osteoclastic activity at the margins?",
+      "gold": "yes",
+      "prediction": "yes",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "yes_no": true,
+      "top_question_score": 0.8169852495193481,
+      "top_image_score": 0.8712822198867798,
+      "held_out": true
+    }
+  ],
+  "errors": [
+    {
+      "question": "what are positively charged, thus allowing the compaction of the negatively charged dna?",
+      "gold": "the histone subunits",
+      "prediction": "the cell membrane and the extracellular matrix proteins",
+      "exact_match": false,
+      "token_f1": 0.18181818181818182,
+      "yes_no": false,
+      "top_question_score": 0.7788927555084229,
+      "top_image_score": 0.8502578735351562,
+      "held_out": true
+    },
+    {
+      "question": "how are the histone subunits charged?",
+      "gold": "positively charged",
+      "prediction": "no",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "yes_no": false,
+      "top_question_score": 0.8430913686752319,
+      "top_image_score": 0.8502578735351562,
+      "held_out": true
+    },
+    {
+      "question": "what is showing increased eosinophilia of cytoplasm, and swelling of occasional cells?",
+      "gold": "early (reversible) ischemic injury",
+      "prediction": "hepatoctye injury in fatty liver disease",
+      "exact_match": false,
+      "token_f1": 0.2,
+      "yes_no": false,
+      "top_question_score": 0.7412432432174683,
+      "top_image_score": 0.941289484500885,
+      "held_out": true
+    },
+    {
+      "question": "what shows branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground-glass nuclei?",
+      "gold": "microscopy",
+      "prediction": "no",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "yes_no": false,
+      "top_question_score": 0.6873080134391785,
+      "top_image_score": 0.9377424716949463,
+      "held_out": true
+    },
+    {
+      "question": "does microscopy show branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground-glass nuclei?",
+      "gold": "yes",
+      "prediction": "no",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "yes_no": true,
+      "top_question_score": 0.7412128448486328,
+      "top_image_score": 0.9377424716949463,
+      "held_out": true
+    },
+    {
+      "question": "what is involvedd in pathogenesis of two main types of diabetes mellitus?",
+      "gold": "chematic mechanisms",
+      "prediction": "oedema",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "yes_no": false,
+      "top_question_score": 0.8294358253479004,
+      "top_image_score": 0.9552530646324158,
+      "held_out": true
+    },
+    {
+      "question": "what is chematic mechanisms involved in?",
+      "gold": "pathogenesis of two main types of diabetes mellitus",
+      "prediction": "oedema",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "yes_no": false,
+      "top_question_score": 0.906477689743042,
+      "top_image_score": 0.9552530646324158,
+      "held_out": true
+    },
+    {
+      "question": "are numbers in the illustrations involved in pathogenesis of two main types of diabetes mellitus?",
+      "gold": "no",
+      "prediction": "yes",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "yes_no": true,
+      "top_question_score": 0.7978783845901489,
+      "top_image_score": 0.9552530646324158,
+      "held_out": true
+    }
+  ],
+  "index_dir": "indexes/pathvqa",
+  "index_split": "all",
+  "eval_split": "test",
+  "model": "vinid/plip"
+}

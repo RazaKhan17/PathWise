@@ -1,0 +1,39 @@
+{
+  "task": "retrieval",
+  "queries": 6111,
+  "skipped_not_in_index": 0,
+  "cross_modal": {
+    "flat": {
+      "count": 6111,
+      "recall@1": 0.0018000327278677793,
+      "recall@5": 0.007036491572574047,
+      "recall@10": 0.014236622484045164,
+      "mrr": 0.00440339174997987,
+      "requested_mode": "flat",
+      "resolved_mode": "flat",
+      "mean_latency_ms": 0.2256436277194207
+    },
+    "ivf": {
+      "count": 6111,
+      "recall@1": 0.0018000327278677793,
+      "recall@5": 0.006381934216985763,
+      "recall@10": 0.012763868433971527,
+      "mrr": 0.004096243308319892,
+      "requested_mode": "ivf",
+      "resolved_mode": "ivf",
+      "mean_latency_ms": 0.04428128227844119
+    },
+    "count": 6111
+  },
+  "self_retrieval": {
+    "count": 4288,
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "mrr": 1.0
+  },
+  "index_dir": "indexes/pathvqa",
+  "index_split": "all",
+  "eval_split": "test",
+  "model": "vinid/plip"
+}
